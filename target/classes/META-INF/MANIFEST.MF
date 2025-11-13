@@ -1,0 +1,7 @@
+Manifest-Version: 1.0
+Build-Jdk-Spec: 23
+Implementation-Title: WebGoat
+Implementation-Version: 2024.2-SNAPSHOT
+Implementation-Vendor: OWASP
+Created-By: Maven Integration for Eclipse
+
